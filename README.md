@@ -1,12 +1,26 @@
 # 🧩 DSA for Beginners in Python
 
-Short, beginner-friendly problems on arrays, strings and hash maps, to build the habit of **thinking in loops, indices, pointers and lookups** before moving on to harder data structures and algorithms.
+Short, beginner-friendly problems, together with simple theory on **data structures, algorithms, math and databases**. The goal is to build the habit of **thinking in loops, indices, pointers and lookups**, and then to see what is built on top of them.
 
 Every problem has a ready-to-run practice file that checks your answer, a hint if you get stuck, and a hidden solution with an explanation.
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
-![Problems](https://img.shields.io/badge/problems-10-blue)
+![Problems](https://img.shields.io/badge/problems-25-blue)
 ![Level](https://img.shields.io/badge/level-beginner-brightgreen)
+
+---
+
+## 🗺️ What's inside
+
+| Folder | What you will find |
+|---|---|
+| ➗ [math](math) | [GCD](math/gcd) · [Prime numbers](math/prime-numbers) · [Fast power](math/fast-power) |
+| 🧱 [data-structures](data-structures) | [Linked list](data-structures/linear/linked-list) · [Stack](data-structures/linear/stack) · [Queue](data-structures/linear/queue) · [Hash map](data-structures/hash-based/hash-map) · [Tree](data-structures/hierarchical/tree) |
+| ⚙️ [algorithms](algorithms) | [Bubble sort](algorithms/bubble-sort) · [Merge sort](algorithms/merge-sort) · [Binary search](algorithms/binary-search) · [Two pointers](algorithms/two-pointers) · [Maze](algorithms/maze) |
+| 🗄️ [databases](databases) | [Queries](databases/queries) · [Joins](databases/joins) · [Indexes](databases/indexes) |
+| 📋 [problems](problems) | 25 problems to solve yourself |
+
+Every folder has a theory page, and every topic has a short Python file you can run.
 
 ---
 
@@ -39,23 +53,45 @@ Every problem has a ready-to-run practice file that checks your answer, a hint i
 | 03 | [First Index of Target](problems/03-first-index-of-target) | 🟢 Easy | Linear search | ✅ |
 | 04 | [Running Sum](problems/04-running-sum) | 🟢 Easy | Prefix sums | ✅ |
 | 05 | [Reverse Array](problems/05-reverse-array) | 🟢 Easy | Two pointers | ✅ |
-| 06 | [Valid Palindrome](problems/06-valid-palindrome) | 🟢 Easy | Two pointers · Strings | 🔜 |
-| 07 | [Character Frequency](problems/07-character-frequency) | 🟢 Easy | Hash maps | 🔜 |
-| 08 | [Contains Duplicate](problems/08-contains-duplicate) | 🟢 Easy | Sets | 🔜 |
-| 09 | [Pair Exists](problems/09-pair-exists) | 🟢 Easy | Brute force → Sets | 🔜 |
-| 10 | [Find Pair Indices](problems/10-find-pair-indices) | 🟡 Easy+ | Hash maps | 🔜 |
+| 06 | [Valid Palindrome](problems/06-valid-palindrome) | 🟢 Easy | Two pointers · Strings | ✅ |
+| 07 | [Character Frequency](problems/07-character-frequency) | 🟢 Easy | Hash maps | ✅ |
+| 08 | [Contains Duplicate](problems/08-contains-duplicate) | 🟢 Easy | Sets | ✅ |
+| 09 | [Pair Exists](problems/09-pair-exists) | 🟢 Easy | Brute force → Sets | ✅ |
+| 10 | [Find Pair Indices](problems/10-find-pair-indices) | 🟡 Easy+ | Hash maps | ✅ |
+| 11 | [Longest Dry Spell](problems/11-longest-dry-spell) | 🟢 Easy | Counting | ✅ |
+| 12 | [Count Hilltops](problems/12-count-hilltops) | 🟢 Easy | Neighbours in an array | ✅ |
+| 13 | [Evens First](problems/13-evens-first) | 🟢 Easy | Building arrays | ✅ |
+| 14 | [Sticky Keys](problems/14-sticky-keys) | 🟢 Easy | Strings | ✅ |
+| 15 | [Missing House Number](problems/15-missing-house-number) | 🟢 Easy | Math | ✅ |
+| 16 | [Shared Stations](problems/16-shared-stations) | 🟢 Easy | Sets | ✅ |
+| 17 | [First Solo Visitor](problems/17-first-solo-visitor) | 🟢 Easy | Hash maps | ✅ |
+| 18 | [Cheapest Stay](problems/18-cheapest-stay) | 🟡 Easy+ | Sliding window | ✅ |
+| 19 | [Fair Cuts](problems/19-fair-cuts) | 🟡 Easy+ | Prefix sums | ✅ |
+| 20 | [Undo Button](problems/20-undo-button) | 🟡 Easy+ | Stack | ✅ |
+| 21 | [Next Taller Building](problems/21-next-taller-building) | 🟠 Medium | Monotonic stack | ✅ |
+| 22 | [Ticket Line](problems/22-ticket-line) | 🟡 Easy+ | Queue | ✅ |
+| 23 | [Largest Park](problems/23-largest-park) | 🟠 Medium | Grid · DFS | ✅ |
+| 24 | [First Big Enough Parcel](problems/24-first-big-enough-parcel) | 🟡 Easy+ | Binary search | ✅ |
+| 25 | [Merge Timetables](problems/25-merge-timetables) | 🟡 Easy+ | Two pointers | ✅ |
 
-✅ = solution published · 🔜 = coming soon. More problems are added regularly, so ⭐ star the repo to follow along.
+✅ = solution published. More problems are added regularly, so ⭐ star the repo to follow along.
 
 ---
 
 ## 📁 Structure
 
 ```text
+math/                     ← one folder per topic
+data-structures/
+├── linear/               ← linked list, stack, queue
+├── hash-based/           ← hash map
+└── hierarchical/         ← tree
+algorithms/
+databases/
 problems/
 └── 01-find-maximum/
-    ├── README.md     ← problem, examples, constraints, hint and hidden solution
-    └── practice.py   ← write your answer here and run it
+    ├── README.md         ← problem, examples, constraints, hint and hidden solution
+    └── practice.py       ← write your answer here and run it
 ```
 
 ## 🧠 Rules of the game

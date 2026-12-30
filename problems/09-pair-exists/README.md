@@ -49,27 +49,27 @@ Try every pair of positions `i` and `j`. How do you make sure `i` and `j` are ne
 
 </details>
 
-<!--
-SOLUTION: not published yet. This comment is invisible on GitHub.
-When you have solved it, delete these comment lines and fill in the block below.
-
 <details>
 <summary><b>✅ Solution</b> (try it yourself first!)</summary>
 
 <br>
 
 ```python
-paste your solution here
+def solve(nums, target):
+    for i in range(len(nums)):
+        for j in range(i+1, len(nums)):
+            if nums[i] + nums[j] == target:
+                return True
+    return False
 ```
 
-**How it works.** one or two sentences
+**How it works.** Try every pair of positions. Starting `j` from `i+1` guarantees that an element is never paired with itself and that no pair is checked twice.
 
-**Complexity:** Time **O(?)** · Space **O(?)**
+This is the brute force version. To reach O(n), keep a `set` of the numbers you have seen and check whether `target - nums[i]` is in it, exactly like problem 08.
+
+**Complexity:** Time **O(n²)** · Space **O(1)**
 
 </details>
--->
-
-> ✅ *Solution coming soon.*
 
 ---
 

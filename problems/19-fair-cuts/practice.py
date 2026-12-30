@@ -1,0 +1,22 @@
+# 19 · Fair Cuts
+# Write your answer inside solve(), then run this file.
+
+
+def solve(nums: list[int]) -> int:
+    # your code here
+    pass
+
+
+# ---- tests (no need to change anything below) ----
+
+result = solve([1, 2, 3])
+print("✅" if result == 1 else "❌", 'solve([1, 2, 3])', "->", result, "| expected 1")
+
+result = solve([0, 0, 0])
+print("✅" if result == 2 else "❌", 'solve([0, 0, 0])', "->", result, "| expected 2")
+
+result = solve([5])
+print("✅" if result == 0 else "❌", 'solve([5])', "->", result, "| expected 0")
+
+result = solve([2, -2, 2, -2])
+print("✅" if result == 1 else "❌", 'solve([2, -2, 2, -2])', "->", result, "| expected 1")

@@ -53,27 +53,28 @@ This is problem 05 again, but instead of swapping you only compare. The moment o
 
 </details>
 
-<!--
-SOLUTION: not published yet. This comment is invisible on GitHub.
-When you have solved it, delete these comment lines and fill in the block below.
-
 <details>
 <summary><b>✅ Solution</b> (try it yourself first!)</summary>
 
 <br>
 
 ```python
-paste your solution here
+def solve(s):
+    left = 0
+    right = len(s)-1
+    while left < right:
+        if s[left] != s[right]:
+            return False
+        left += 1
+        right -= 1
+    return True
 ```
 
-**How it works.** one or two sentences
+**How it works.** Two pointers start at both ends and compare their characters while walking toward the middle. The first pair that doesn't match returns `False` right away. If the pointers meet without a mismatch, the string is a palindrome.
 
-**Complexity:** Time **O(?)** · Space **O(?)**
+**Complexity:** Time **O(n)** · Space **O(1)**
 
 </details>
--->
-
-> ✅ *Solution coming soon.*
 
 ---
 

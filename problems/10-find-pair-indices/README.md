@@ -52,27 +52,26 @@ Start from your answer to problem 09, but return the positions instead of `True`
 
 </details>
 
-<!--
-SOLUTION: not published yet. This comment is invisible on GitHub.
-When you have solved it, delete these comment lines and fill in the block below.
-
 <details>
 <summary><b>✅ Solution</b> (try it yourself first!)</summary>
 
 <br>
 
 ```python
-paste your solution here
+def solve(nums, target):
+    seen = {}
+    for i in range(len(nums)):
+        needed = target - nums[i]
+        if needed in seen:
+            return [seen[needed], i]
+        seen[nums[i]] = i
 ```
 
-**How it works.** one or two sentences
+**How it works.** The dict maps each number we have passed to its index. At every position we ask: *have I already seen the number that completes this one?* If yes, we return both indices. We store the current number only **after** the check, so an element can never be paired with itself.
 
-**Complexity:** Time **O(?)** · Space **O(?)**
+**Complexity:** Time **O(n)** · Space **O(n)**
 
 </details>
--->
-
-> ✅ *Solution coming soon.*
 
 ---
 

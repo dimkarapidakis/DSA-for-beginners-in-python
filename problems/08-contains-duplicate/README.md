@@ -48,27 +48,26 @@ First get any correct answer, even with two loops. Then think: what if you remem
 
 </details>
 
-<!--
-SOLUTION: not published yet. This comment is invisible on GitHub.
-When you have solved it, delete these comment lines and fill in the block below.
-
 <details>
 <summary><b>✅ Solution</b> (try it yourself first!)</summary>
 
 <br>
 
 ```python
-paste your solution here
+def solve(nums):
+    seen = set()
+    for i in nums:
+        if i in seen:
+            return True
+        seen.add(i)
+    return False
 ```
 
-**How it works.** one or two sentences
+**How it works.** The set remembers every number we have already walked past. If the current number is in it, we have found a duplicate and can stop. Looking something up in a `set` takes O(1) on average, which is why the second loop is not needed.
 
-**Complexity:** Time **O(?)** · Space **O(?)**
+**Complexity:** Time **O(n)** · Space **O(n)**
 
 </details>
--->
-
-> ✅ *Solution coming soon.*
 
 ---
 

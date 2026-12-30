@@ -47,27 +47,27 @@ Start with an empty dict. For each character there are only two cases: you have 
 
 </details>
 
-<!--
-SOLUTION: not published yet. This comment is invisible on GitHub.
-When you have solved it, delete these comment lines and fill in the block below.
-
 <details>
 <summary><b>✅ Solution</b> (try it yourself first!)</summary>
 
 <br>
 
 ```python
-paste your solution here
+def solve(s):
+    freq = {}
+    for i in s:
+        if i in freq:
+            freq[i] += 1
+        else:
+            freq[i] = 1
+    return freq
 ```
 
-**How it works.** one or two sentences
+**How it works.** Walk through the string once. If the character is already a key, add 1 to its value. If it is the first time we see it, create the key with the value 1. Checking a key in a `dict` takes O(1) on average, so the whole pass is O(n).
 
-**Complexity:** Time **O(?)** · Space **O(?)**
+**Complexity:** Time **O(n)** · Space **O(k)** for k different characters
 
 </details>
--->
-
-> ✅ *Solution coming soon.*
 
 ---
 
