@@ -7,6 +7,8 @@ Every problem has a ready-to-run practice file that checks your answer, a hint i
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Problems](https://img.shields.io/badge/problems-25-blue)
 ![Level](https://img.shields.io/badge/level-beginner-brightgreen)
+![Dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
+[![Stars](https://img.shields.io/github/stars/dimkarapidakis/DSA-for-beginners-in-python?style=social)](https://github.com/dimkarapidakis/DSA-for-beginners-in-python/stargazers)
 
 ---
 
@@ -38,6 +40,10 @@ Every folder has a theory page, and every topic has a short Python file you can 
    python problems/01-find-maximum/practice.py
    ```
    Every ✅ is a passed test. Fix the ❌ ones and run again.
+   ```text
+   ✅ solve([3, 7, 2, 9, 4]) -> 9 | expected 9
+   ❌ solve([-5, -2, -8]) -> 0 | expected -2
+   ```
 5. **Stuck?** Open the 💡 hint on the problem page. Still stuck after a real attempt? Open the ✅ solution.
 
 > **Try before you peek.** You learn far more from 20 minutes of struggling than from 2 minutes of reading a solution.
